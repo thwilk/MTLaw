@@ -15,126 +15,294 @@
   <header class="site-header">
     <div class="container header-inner">
       <div class="logo">MT Legal Group</div>
-      <nav>
-        <a href="#practice-areas">Practice Areas</a>
-        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav">
+        <a href="#" class="nav-link active" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="about">About Us</a>
+        <a href="#" class="nav-link" data-page="services">Services</a>
+        <a href="#" class="nav-link btn btn-outline" data-page="contact">Contact Us</a>
       </nav>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section id="hero">
-    <div class="hero-overlay"></div>
-    <div class="container hero-content">
-      <p class="hero-eyebrow">New Mexico Legal Counsel</p>
-      <h1>MT Legal Group</h1>
-      <p class="hero-tagline">Experienced Legal Counsel Across New Mexico</p>
-      <a href="#contact" class="btn btn-gold">Schedule a Consultation</a>
-    </div>
-  </section>
+  <!-- ======================== HOME ======================== -->
+  <div class="page active" id="page-home">
 
-  <!-- PRACTICE AREAS -->
-  <section id="practice-areas">
-    <div class="container">
-      <div class="section-header">
-        <h2>Practice Areas</h2>
-        <p>Comprehensive legal services tailored to your needs</p>
+    <section id="hero">
+      <div class="container hero-content">
+        <p class="hero-eyebrow">New Mexico Legal Counsel</p>
+        <h1>Protect What<br>Matters Most.</h1>
+        <p class="hero-tagline">At MT Legal Group, we believe proper estate planning is about both preparing proper documents and preparing the people they protect. We help New Mexico families think through the questions that don't have easy answers—who will care for your children, how to provide for a spouse, or what happens if illness comes before old age—and turn those answers into a plan that protects your wishes, your assets, and the people you love. From wills and trusts to healthcare directives, our experienced attorneys provide dependable guidance to help you prepare for the future with confidence.</p>
+        <a href="#" class="btn btn-gold" data-page="contact">Schedule a Consultation</a>
       </div>
-      <div class="cards-grid">
+    </section>
 
-        <div class="card">
-          <div class="card-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414a1 1 0 0 1 .293.707V19a2 2 0 0 1-2 2z"/></svg>
+    <section id="firm-intro">
+      <div class="container">
+        <p class="firm-intro-text">While small business formation and estate planning are the heart of our practice, we also offer comprehensive legal services tailored to the diverse needs of individuals, families, and businesses throughout the state. Based in Farmington and serving clients across New Mexico, we're committed to making the legal process straightforward, personalized, and focused on protecting what matters most.</p>
+      </div>
+    </section>
+
+    <section id="practice-areas">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Practice Areas</h2>
+        </div>
+        <div class="cards-grid">
+
+          <div class="card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414a1 1 0 0 1 .293.707V19a2 2 0 0 1-2 2z"/></svg>
+            </div>
+            <h3>Estate Planning</h3>
+            <p>Wills, trusts, healthcare directives, and other planning tools designed to help you prepare for the future and protect your wishes.</p>
           </div>
-          <h3>Estate Planning</h3>
-          <p>Wills, trusts, powers of attorney, and healthcare directives crafted to protect your family and legacy for generations to come.</p>
+
+          <div class="card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Personal Injury</h3>
+            <p>Helping clients pursue justice and compensation when they have been injured due to someone else's negligence.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3>Probate</h3>
+            <p>Assisting families through the estate administration process with guidance and support during difficult times.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <h3>Property</h3>
+            <p>Providing legal assistance with property matters, transactions, and disputes to help protect your interests.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2m-6 9l2 2 4-4"/></svg>
+            </div>
+            <h3>Regulatory Compliance</h3>
+            <p>Helping businesses and organizations understand legal requirements and navigate changing regulations.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3>Business Formation &amp; Planning</h3>
+            <p>Supporting entrepreneurs and business owners with the legal foundation needed to both start and grow their businesses.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /#page-home -->
+
+  <!-- ======================== ABOUT ======================== -->
+  <div class="page" id="page-about">
+
+    <div class="page-banner">
+      <div class="container">
+        <p class="banner-eyebrow">Who We Are</p>
+        <h1>About MT Legal Group</h1>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container about-inner">
+        <div class="about-content">
+          <p>MT Legal Group is a New Mexico based law firm proudly serving clients throughout the Land of Enchantment. Through our network of experienced attorneys across the state, we are able to provide trusted legal services to clients in communities including Las Cruces, Clovis, Santa Fe, Albuquerque, Taos, and San Juan County. Our team is dedicated to providing reliable guidance, personalized support, and the confidence that your legal needs are in capable hands.</p>
+          <p>With over 25 years of legal experience, the professionals at MT Legal Group are committed to delivering practical legal solutions with a client-focused approach. We take the time to understand your unique needs, explain your options clearly, and provide trusted guidance every step of the way. Whether you're planning for the future or navigating a legal matter, we're here to help you move forward with confidence.</p>
+          <a href="#" class="btn btn-gold" data-page="contact">Contact Us Today</a>
+        </div>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-number">25+</span>
+            <span class="stat-label">Years of Legal Experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">NM</span>
+            <span class="stat-label">Statewide Network of Attorneys</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">6+</span>
+            <span class="stat-label">Areas of Practice</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div><!-- /#page-about -->
+
+  <!-- ======================== SERVICES ======================== -->
+  <div class="page" id="page-services">
+
+    <div class="page-banner">
+      <div class="container">
+        <p class="banner-eyebrow">What We Do</p>
+        <h1>Our Services</h1>
+      </div>
+    </div>
+
+    <section id="services">
+      <div class="container">
+        <p class="services-intro">MT Legal Group offers a broad range of legal services designed to meet the needs of clients throughout New Mexico. Our approach combines experience, attention to detail, and a thorough understanding of the law to help clients navigate important decisions and legal challenges.</p>
+
+        <div class="services-grid">
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5.586a1 1 0 0 1 .707.293l5.414 5.414a1 1 0 0 1 .293.707V19a2 2 0 0 1-2 2z"/></svg>
+            </div>
+            <div class="service-body">
+              <h3>Estate Planning</h3>
+              <p>A full plan tailored to your family, your assets, and your wishes. We start with a conversation and build from there.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div class="service-body">
+              <h3>Personal Injury</h3>
+              <p>If you've been injured due to someone else's negligence, we're here to help you pursue the compensation you deserve. We provide compassionate guidance and strong advocacy throughout the legal process.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <div class="service-body">
+              <h3>Probate</h3>
+              <p>Navigating the probate process can be overwhelming. We assist families with estate administration, helping ensure assets are distributed efficiently while minimizing unnecessary stress and complications.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+            <div class="service-body">
+              <h3>Property</h3>
+              <p>Whether you're buying, selling, transferring, or resolving disputes involving property, we provide knowledgeable legal guidance to help protect your rights and investments.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2m-6 9l2 2 4-4"/></svg>
+            </div>
+            <div class="service-body">
+              <h3>Regulatory Compliance</h3>
+              <p>Businesses and organizations face an ever-changing and hostile landscape when dealing with New Mexico Regulatory Agencies. We help clients understand and comply with applicable regulations, reducing risk and supporting long-term success.</p>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div class="service-body">
+              <h3>Business Formation &amp; Planning</h3>
+              <p>From choosing the right business structure to planning for future growth, we help entrepreneurs and business owners establish a strong legal foundation to protect their entrepreneurial spirit and make informed decisions.</p>
+            </div>
+          </div>
+
+          <div class="service-card service-card-full">
+            <div class="service-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div class="service-body">
+              <h3>General Legal Representation</h3>
+              <p>Not every legal matter fits into one category. We provide dependable legal counsel and representation across a wide range of civil and criminal matters, offering personalized solutions tailored to your unique needs.</p>
+            </div>
+          </div>
+
         </div>
 
-        <div class="card">
-          <div class="card-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          </div>
-          <h3>Personal Injury</h3>
-          <p>Aggressive representation for accident victims. We fight to secure maximum compensation for medical bills, lost wages, and pain and suffering.</p>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-          </div>
-          <h3>Property Law</h3>
-          <p>Real estate transactions, landlord-tenant disputes, boundary issues, and title matters handled with precision and care.</p>
-        </div>
-
-        <div class="card">
-          <div class="card-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-          </div>
-          <h3>Business Law</h3>
-          <p>Entity formation, contracts, business disputes, and compliance guidance to help your New Mexico business start strong and grow with confidence.</p>
-        </div>
-
-        <div class="card card-wide">
-          <div class="card-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-          </div>
-          <h3>Additional Legal Services</h3>
-          <p>MT Legal Group offers full-service legal coverage across New Mexico. If you don't see your specific need above, reach out — we likely can help or refer you to the right resource.</p>
+        <div class="services-cta">
+          <p>Every legal matter is unique, and finding the right representation is an important first step. Contact MT Legal Group to discuss your needs, and our team will help you determine how we can assist you.</p>
+          <a href="#" class="btn btn-gold" data-page="contact">Contact Us</a>
         </div>
 
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container contact-inner">
-      <div class="contact-text">
-        <h2>Get in Touch</h2>
-        <p>Ready to discuss your legal matter? Fill out the form and we'll respond within one business day.</p>
-        <ul class="contact-details">
-          <li>
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            New Mexico
-          </li>
-          <li>
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.87-.87a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.5 16.92z"/></svg>
-            Available by appointment
-          </li>
-        </ul>
+  </div><!-- /#page-services -->
+
+  <!-- ======================== CONTACT ======================== -->
+  <div class="page" id="page-contact">
+
+    <div class="page-banner">
+      <div class="container">
+        <p class="banner-eyebrow">Reach Out</p>
+        <h1>Contact Us</h1>
       </div>
-
-      <form id="contact-form" action="https://formspree.io/f/mgogngow" method="POST">
-        <div class="form-group">
-          <label for="name">Full Name <span aria-hidden="true">*</span></label>
-          <input type="text" id="name" name="name" placeholder="Jane Smith" required />
-        </div>
-        <div class="form-group">
-          <label for="email">Email Address <span aria-hidden="true">*</span></label>
-          <input type="email" id="email" name="email" placeholder="jane@example.com" required />
-        </div>
-        <div class="form-group">
-          <label for="phone">Phone Number</label>
-          <input type="tel" id="phone" name="phone" placeholder="(505) 555-0100" />
-        </div>
-        <div class="form-group">
-          <label for="message">How can we help? <span aria-hidden="true">*</span></label>
-          <textarea id="message" name="message" rows="5" placeholder="Briefly describe your legal matter..." required></textarea>
-        </div>
-        <button type="submit" class="btn btn-gold btn-full" id="submit-btn">
-          <span class="btn-text">Send Message</span>
-          <span class="btn-loading" hidden>Sending...</span>
-        </button>
-        <p class="form-status" id="form-status" hidden></p>
-      </form>
     </div>
-  </section>
+
+    <section id="contact">
+      <div class="container contact-inner">
+
+        <div class="contact-info">
+          <h2>Get in Touch</h2>
+          <ul class="contact-details">
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.41 2 2 0 0 1 3.6 1.24h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6.06 6.06l.87-.87a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.5 16.92z"/></svg>
+              <div>
+                <span class="detail-label">Phone</span>
+                <a href="tel:5055720149">505-572-0149</a>
+              </div>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+              <div>
+                <span class="detail-label">Fax</span>
+                <span>1 (928)-962-6218</span>
+              </div>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div>
+                <span class="detail-label">Email</span>
+                <a href="mailto:Info@mtlegalgroup.org">Info@mtlegalgroup.org</a>
+              </div>
+            </li>
+            <li>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <span class="detail-label">Address</span>
+                <span>1117 N Auburn Ave<br>Farmington, NM 87401</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact-message-box">
+          <h2>Interested in Becoming a Client?</h2>
+          <p>If you are interested in becoming a client, email us at <a href="mailto:Info@mtlegalgroup.org">Info@mtlegalgroup.org</a>. Include a brief description of the legal service you are seeking and your necessary contact information, and we will get back to you shortly.</p>
+          <a href="mailto:Info@mtlegalgroup.org" class="btn btn-gold">Send Us an Email</a>
+        </div>
+
+      </div>
+    </section>
+
+  </div><!-- /#page-contact -->
 
   <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-name">MT Legal Group</p>
-      <p class="footer-copy">&copy; <span id="year"></span> MT Legal Group. All rights reserved. | New Mexico</p>
+      <p class="footer-copy">&copy; <span id="year"></span> MT Legal Group. All rights reserved. | Farmington, New Mexico</p>
     </div>
   </footer>
 
