@@ -55,6 +55,37 @@ navToggle.addEventListener('click', () => {
   navToggle.setAttribute('aria-expanded', isOpen);
 });
 
+// ─── Contact Form (Formspree, no redirect) ────────────────────────────────────
+const contactForm = document.querySelector('.contact-form');
+if (contactForm) {
+  contactForm.addEventListener('submit', async e => {
+    e.preventDefault();
+    const btn = contactForm.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    try {
+      const res = await fetch(contactForm.action, {
+        method: 'POST',
+        body: new FormData(contactForm),
+        headers: { Accept: 'application/json' }
+      });
+
+      if (res.ok) {
+        contactForm.innerHTML = '<p class="form-success">Thank you! Your message has been received. We\'ll be in touch shortly.</p>';
+      } else {
+        btn.disabled = false;
+        btn.textContent = 'Send Message';
+        alert('Something went wrong. Please try again or email us directly.');
+      }
+    } catch {
+      btn.disabled = false;
+      btn.textContent = 'Send Message';
+      alert('Something went wrong. Please try again or email us directly.');
+    }
+  });
+}
+
 // ─── Header Shadow on Scroll ──────────────────────────────────────────────────
 const header = document.querySelector('.site-header');
 window.addEventListener('scroll', () => {

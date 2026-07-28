@@ -38,7 +38,7 @@
         <p class="hero-eyebrow">New Mexico Legal Counsel</p>
         <h1>Protect What<br>Matters Most.</h1>
         <p class="hero-tagline">At MT Legal Group, we believe proper estate planning is about both preparing proper documents and preparing the people they protect. We help New Mexico families think through the questions that don't have easy answers—who will care for your children, how to provide for a spouse, or what happens if illness comes before old age—and turn those answers into a plan that protects your wishes, your assets, and the people you love. From wills and trusts to healthcare directives, our experienced attorneys provide dependable guidance to help you prepare for the future with confidence.</p>
-        <a href="#" class="btn btn-gold" data-page="contact">Schedule a Consultation</a>
+        <a href="#" class="btn btn-gold" data-page="contact">Contact Us</a>
       </div>
     </section>
 
@@ -114,8 +114,11 @@
 
     <div class="page-banner">
       <div class="container">
-        <p class="banner-eyebrow">Who We Are</p>
+        <!-- <p class="banner-eyebrow">Who We Are</p> -->
+        <p class="banner-eyebrow"></p>
         <h1>About MT Legal Group</h1>
+        <p class="banner-eyebrow"></p>
+
       </div>
     </div>
 
@@ -150,8 +153,11 @@
 
     <div class="page-banner">
       <div class="container">
-        <p class="banner-eyebrow">What We Do</p>
+        <!-- <p class="banner-eyebrow">Legal Specialities</p> -->
+        <p class="banner-eyebrow"></p>
         <h1>Our Services</h1>
+        <p class="banner-eyebrow"></p>
+
       </div>
     </div>
 
@@ -249,8 +255,11 @@
 
     <div class="page-banner">
       <div class="container">
-        <p class="banner-eyebrow">Reach Out</p>
+        <!-- <p class="banner-eyebrow">Reach Out</p> -->
+        <p class="banner-eyebrow"></p>
         <h1>Contact Us</h1>
+        <p class="banner-eyebrow"></p>
+
       </div>
     </div>
 
@@ -292,9 +301,29 @@
         </div>
 
         <div class="contact-message-box">
-          <h2>Interested in Becoming a Client?</h2>
-          <p>If you are interested in becoming a client, email us at <a href="mailto:info@mtlegalgroup.org">info@mtlegalgroup.org</a>. Include a brief description of the legal service you are seeking and your necessary contact information, and we will get back to you shortly.</p>
-          <a href="mailto:Info@mtlegalgroup.org" class="btn btn-gold">Send Us an Email</a>
+          <h2>Reach out to our team</h2>
+          <p>Fill out the form below with a brief description of your legal matter and your contact information, and a member of our team will get back to you shortly.</p>
+          <form class="contact-form" action="https://formspree.io/f/mgogngow" method="POST">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Briefly describe the legal service you are seeking..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold">Send Message</button>
+          </form>
         </div>
 
       </div>
