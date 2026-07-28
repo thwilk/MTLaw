@@ -3,22 +3,39 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // ─── Tab Navigation ───────────────────────────────────────────────────────────
 function navigateTo(pageId) {
-  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  const current = document.querySelector('.page.active');
+  const target  = document.getElementById('page-' + pageId);
+  if (!target || target === current) return;
 
-  const target = document.getElementById('page-' + pageId);
-  if (target) target.classList.add('active');
+  const doSwitch = () => {
+    if (current) current.classList.remove('active');
+    target.classList.add('active');
 
-  document.querySelectorAll('.nav-link').forEach(link => {
-    link.classList.toggle('active', link.dataset.page === pageId);
-  });
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.classList.toggle('active', link.dataset.page === pageId);
+    });
+
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  };
+
+  // Fade out current page, then swap
+  if (current) {
+    current.style.transition = 'opacity 0.2s ease';
+    current.style.opacity = '0';
+    setTimeout(() => {
+      current.style.transition = '';
+      current.style.opacity = '';
+      doSwitch();
+    }, 200);
+  } else {
+    doSwitch();
+  }
 
   // Close mobile nav
   const nav = document.getElementById('main-nav');
   const toggle = document.querySelector('.nav-toggle');
   nav.classList.remove('nav-open');
   toggle.setAttribute('aria-expanded', 'false');
-
-  window.scrollTo({ top: 0, behavior: 'instant' });
 }
 
 // Handle all [data-page] clicks (nav links, CTA buttons, etc.)
